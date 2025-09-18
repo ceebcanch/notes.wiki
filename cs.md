@@ -104,9 +104,10 @@ int main() {
 
 Curly braces {} allow multiple lines to belong to the same if/else.
 
+</details> </details>
+
 ---
 
-</details> </details>
 <details> <summary>📘 Mon Sep 8 2025</summary> <details> <summary>Linux/Terminal Commands</summary>
 
 Directories
