@@ -104,6 +104,8 @@ int main() {
 
 Curly braces {} allow multiple lines to belong to the same if/else.
 
+---
+
 </details> </details>
 <details> <summary>📘 Mon Sep 8 2025</summary> <details> <summary>Linux/Terminal Commands</summary>
 
@@ -158,6 +160,9 @@ cin var; only reads non-whitespace tokens.
 ⚠️ Mixing cin and getline requires cin.ignore(1000, '\n'); to discard the leftover newline.
 
 </details> </details>
+
+---
+
 <details> <summary>📘 Wed Sep 3 2025</summary> <details> <summary>Preliminary Notes</summary>
 
 CS is impacted at many universities → Data Science as an alternative.
@@ -228,6 +233,9 @@ int main () {
 }
 
 </details> </details>
+
+---
+
 <details> <summary>📘 Wed Aug 27 2025</summary> <details> <summary>Syntax Basics</summary>
 
 #include <filename> → import header
