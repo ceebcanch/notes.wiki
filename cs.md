@@ -68,7 +68,7 @@
   - Use `setw(n)` to align strings/numbers into columns.  
   - Example:  
 
-  ```cpp
+  cpp
   #include <iostream>
   #include <iomanip>
   #include <string>
@@ -77,7 +77,8 @@
   int main() {
       cout << setw(10) << "thing1" << setw(10) << "thing2" << setw(10) << "thing3" << endl;
       cout << setw(10) << 10 << setw(10) << 20 << setw(10) << 30 << endl;
-  }```
+  }
+
 setprecision() sets decimal precision for floating-point values.
 
 </details> <details> <summary>IF Statements Example</summary>
